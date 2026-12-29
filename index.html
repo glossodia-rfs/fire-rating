@@ -24,13 +24,29 @@
 
   <script>
     const DISTRICT = "Greater Sydney Region";
-    const FEED_URL = "https://nsw.gov.au";
-    const PROXY_URL = "https://allorigins.win" + encodeURIComponent(FEED_URL);
+    const FEED_URL = "https://www.rfs.nsw.gov.au/feeds/fdrToban.xml";
+    const PROXIES = [
+      "https://allorigins.win" + encodeURIComponent(FEED_URL),
+      "https://corsproxy.io?" + encodeURIComponent(FEED_URL)
+    ];
+
+    async function fetchFeed() {
+      for (const proxy of PROXIES) {
+        try {
+          const response = await fetch(proxy + "&t=" + Date.now());
+          if (!response.ok) continue;
+          const text = await response.text();
+          if (text.includes("<District>")) return text;
+        } catch (e) {
+          console.warn("Proxy failed, trying next:", proxy);
+        }
+      }
+      throw new Error("All proxies failed");
+    }
 
     async function updateRating() {
       try {
-        const response = await fetch(PROXY_URL + "&t=" + Date.now());
-        const xmlText = await response.text();
+        const xmlText = await fetchFeed();
         const parser = new DOMParser();
         const xml = parser.parseFromString(xmlText, "text/xml");
 
