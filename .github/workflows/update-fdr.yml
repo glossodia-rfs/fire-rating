@@ -1,0 +1,24 @@
+name: Update NSW RFS Fire Danger Rating
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-xml:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download RFS XML
+        run: curl -s -A "Mozilla/5.0" "https://nsw.gov.au" -o fdr.xml
+      - name: Commit updated XML
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@github.com"
+          git add fdr.xml
+          git diff --staged --quiet || git commit -m "Update RFS FDR feed"
+          git push
