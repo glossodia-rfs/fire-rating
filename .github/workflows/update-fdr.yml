@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Download RFS XML
-        run: curl -s -A "Mozilla/5.0" "https://nsw.gov.au" -o fdr.xml
+        run: curl -sL -A "Mozilla/5.0" "https://www.rfs.nsw.gov.au/feeds/fdrToban.xml" -o fdr.xml
       - name: Commit updated XML
         run: |
           git config user.name "github-actions[bot]"
