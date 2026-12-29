@@ -17,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Sync latest main
+        run: git pull origin main --rebase
       - name: Download RFS XML
         run: curl -sL -A "Mozilla/5.0" "https://www.rfs.nsw.gov.au/feeds/fdrToban.xml" -o fdr.xml
       - name: Commit updated XML
@@ -26,6 +30,5 @@ jobs:
           git add fdr.xml
           if ! git diff --staged --quiet; then
             git commit -m "Update RFS FDR feed"
-            git pull --rebase
-            git push
+            git push origin main
           fi
