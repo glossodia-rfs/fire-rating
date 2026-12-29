@@ -58,7 +58,7 @@
     <Name>Monaro Alpine</Name>
     <RegionNumber>7</RegionNumber>
     <Councils>Snowy Monaro</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
     <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
