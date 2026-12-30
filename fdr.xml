@@ -85,7 +85,7 @@
     <RegionNumber>10</RegionNumber>
     <Councils>Bathurst; Blayney; Cabonne; Cowra; Lithgow; Mid-Western; Oberon; Orange</Councils>
     <DangerLevelToday>EXTREME</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>Yes</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
