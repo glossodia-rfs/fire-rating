@@ -4,7 +4,7 @@
     <Name>Far North Coast</Name>
     <RegionNumber>1</RegionNumber>
     <Councils>Ballina; Byron; Clarence Valley; Kyogle; Lismore; Richmond Valley; Tweed</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>NONE</DangerLevelToday>
     <DangerLevelTomorrow>NONE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -14,7 +14,7 @@
     <RegionNumber>2</RegionNumber>
     <Councils>Bellingen; Coffs Harbour; Port Macquarie-Hastings; Kempsey; Nambucca; Mid-Coast</Councils>
     <DangerLevelToday>NONE</DangerLevelToday>
-    <DangerLevelTomorrow>NONE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -31,7 +31,7 @@
     <Name>Greater Sydney Region</Name>
     <RegionNumber>4</RegionNumber>
     <Councils>The Hills; Blacktown; Blue Mountains; Burwood; Camden; Campbelltown; Canada Bay; Fairfield; Hawkesbury; Hornsby; Hunters Hill; Kogarah; Ku-ring-gai; Lane Cove; Liverpool; Mosman; North Sydney; Parramatta; Penrith; Randwick; Ryde; Strathfield; Sutherland; Sydney; Waverley; Willoughby; Woollahra; Bayside; Canterbury-Bankstown; Central Coast; Cumberland; Georges River; Inner West; Northern Beaches</Councils>
-    <DangerLevelToday>NONE</DangerLevelToday>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
     <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -49,8 +49,8 @@
     <Name>Far South Coast</Name>
     <RegionNumber>6</RegionNumber>
     <Councils>Bega Valley; Eurobodalla</Councils>
-    <DangerLevelToday>NONE</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelTomorrow>NONE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -85,7 +85,7 @@
     <RegionNumber>10</RegionNumber>
     <Councils>Bathurst; Blayney; Cabonne; Cowra; Lithgow; Mid-Western; Oberon; Orange</Councils>
     <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -121,7 +121,7 @@
     <RegionNumber>14</RegionNumber>
     <Councils>Bogan; Coonamble; Gilgandra; Warren</Councils>
     <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -130,7 +130,7 @@
     <RegionNumber>15</RegionNumber>
     <Councils>Bland; Forbes; Lachlan; Narromine; Parkes; Temora; Weddin; Dubbo</Councils>
     <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -138,7 +138,7 @@
     <Name>Southern Slopes</Name>
     <RegionNumber>16</RegionNumber>
     <Councils>Cootamundra-Gundagai; Hilltops; Snowy Valleys</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
     <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -147,7 +147,7 @@
     <Name>Eastern Riverina</Name>
     <RegionNumber>17</RegionNumber>
     <Councils>Albury; Coolamon; Greater Hume; Junee; Lockhart; Wagga Wagga</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
     <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -157,7 +157,7 @@
     <RegionNumber>18</RegionNumber>
     <Councils>Berrigan; Edward River; Federation; Murray River; Southern parts of Murrumbidgee</Councils>
     <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -166,7 +166,7 @@
     <RegionNumber>19</RegionNumber>
     <Councils>Carrathool; Griffith; Hay; Leeton; Narrandera; Northern parts of Murrumbidgee</Councils>
     <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -184,7 +184,7 @@
     <RegionNumber>21</RegionNumber>
     <Councils>Bourke; Brewarrina; Broken Hill; Central Darling; Cobar</Councils>
     <DangerLevelToday>MODERATE</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>NONE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
