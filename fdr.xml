@@ -31,7 +31,7 @@
     <Name>Greater Sydney Region</Name>
     <RegionNumber>4</RegionNumber>
     <Councils>The Hills; Blacktown; Blue Mountains; Burwood; Camden; Campbelltown; Canada Bay; Fairfield; Hawkesbury; Hornsby; Hunters Hill; Kogarah; Ku-ring-gai; Lane Cove; Liverpool; Mosman; North Sydney; Parramatta; Penrith; Randwick; Ryde; Strathfield; Sutherland; Sydney; Waverley; Willoughby; Woollahra; Bayside; Canterbury-Bankstown; Central Coast; Cumberland; Georges River; Inner West; Northern Beaches</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>NONE</DangerLevelToday>
     <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
