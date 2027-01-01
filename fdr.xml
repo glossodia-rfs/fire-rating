@@ -49,7 +49,7 @@
     <Name>Far South Coast</Name>
     <RegionNumber>6</RegionNumber>
     <Councils>Bega Valley; Eurobodalla</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>NONE</DangerLevelToday>
     <DangerLevelTomorrow>NONE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -76,7 +76,7 @@
     <RegionNumber>9</RegionNumber>
     <Councils>Goulburn Mulwaree; Upper Lachlan; Yass Valley; Queanbeyan-Palerang</Councils>
     <DangerLevelToday>MODERATE</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -84,8 +84,8 @@
     <Name>Central Ranges</Name>
     <RegionNumber>10</RegionNumber>
     <Councils>Bathurst; Blayney; Cabonne; Cowra; Lithgow; Mid-Western; Oberon; Orange</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -102,7 +102,7 @@
     <Name>Northern Slopes</Name>
     <RegionNumber>12</RegionNumber>
     <Councils>Gunnedah; Gwydir; Inverell; Liverpool Plains; Tamworth</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
     <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -112,7 +112,7 @@
     <RegionNumber>13</RegionNumber>
     <Councils>Moree Plains; Narrabri; Walgett; Warrumbungle</Councils>
     <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -120,7 +120,7 @@
     <Name>Upper Central West Plains</Name>
     <RegionNumber>14</RegionNumber>
     <Councils>Bogan; Coonamble; Gilgandra; Warren</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
     <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -129,8 +129,8 @@
     <Name>Lower Central West Plains</Name>
     <RegionNumber>15</RegionNumber>
     <Councils>Bland; Forbes; Lachlan; Narromine; Parkes; Temora; Weddin; Dubbo</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -139,7 +139,7 @@
     <RegionNumber>16</RegionNumber>
     <Councils>Cootamundra-Gundagai; Hilltops; Snowy Valleys</Councils>
     <DangerLevelToday>MODERATE</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -156,8 +156,8 @@
     <Name>Southern Riverina</Name>
     <RegionNumber>18</RegionNumber>
     <Councils>Berrigan; Edward River; Federation; Murray River; Southern parts of Murrumbidgee</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -165,8 +165,8 @@
     <Name>Northern Riverina</Name>
     <RegionNumber>19</RegionNumber>
     <Councils>Carrathool; Griffith; Hay; Leeton; Narrandera; Northern parts of Murrumbidgee</Councils>
-    <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
