@@ -23,7 +23,7 @@
     <RegionNumber>3</RegionNumber>
     <Councils>Cessnock; Dungog; Lake Macquarie; Maitland; Muswellbrook; Newcastle; Port Stephens; Singleton; Upper Hunter</Councils>
     <DangerLevelToday>MODERATE</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -112,7 +112,7 @@
     <RegionNumber>13</RegionNumber>
     <Councils>Moree Plains; Narrabri; Walgett; Warrumbungle</Councils>
     <DangerLevelToday>HIGH</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -121,7 +121,7 @@
     <RegionNumber>14</RegionNumber>
     <Councils>Bogan; Coonamble; Gilgandra; Warren</Councils>
     <DangerLevelToday>MODERATE</DangerLevelToday>
-    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
