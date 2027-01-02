@@ -5,7 +5,7 @@
     <RegionNumber>1</RegionNumber>
     <Councils>Ballina; Byron; Clarence Valley; Kyogle; Lismore; Richmond Valley; Tweed</Councils>
     <DangerLevelToday>NONE</DangerLevelToday>
-    <DangerLevelTomorrow>NONE</DangerLevelTomorrow>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -22,8 +22,8 @@
     <Name>Greater Hunter</Name>
     <RegionNumber>3</RegionNumber>
     <Councils>Cessnock; Dungog; Lake Macquarie; Maitland; Muswellbrook; Newcastle; Port Stephens; Singleton; Upper Hunter</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
-    <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
+    <DangerLevelToday>HIGH</DangerLevelToday>
+    <DangerLevelTomorrow>MODERATE</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
   </District>
@@ -75,7 +75,7 @@
     <Name>Southern Ranges</Name>
     <RegionNumber>9</RegionNumber>
     <Councils>Goulburn Mulwaree; Upper Lachlan; Yass Valley; Queanbeyan-Palerang</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>HIGH</DangerLevelToday>
     <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -84,7 +84,7 @@
     <Name>Central Ranges</Name>
     <RegionNumber>10</RegionNumber>
     <Councils>Bathurst; Blayney; Cabonne; Cowra; Lithgow; Mid-Western; Oberon; Orange</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>HIGH</DangerLevelToday>
     <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -120,7 +120,7 @@
     <Name>Upper Central West Plains</Name>
     <RegionNumber>14</RegionNumber>
     <Councils>Bogan; Coonamble; Gilgandra; Warren</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>HIGH</DangerLevelToday>
     <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -129,7 +129,7 @@
     <Name>Lower Central West Plains</Name>
     <RegionNumber>15</RegionNumber>
     <Councils>Bland; Forbes; Lachlan; Narromine; Parkes; Temora; Weddin; Dubbo</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>HIGH</DangerLevelToday>
     <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -138,7 +138,7 @@
     <Name>Southern Slopes</Name>
     <RegionNumber>16</RegionNumber>
     <Councils>Cootamundra-Gundagai; Hilltops; Snowy Valleys</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>HIGH</DangerLevelToday>
     <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -156,7 +156,7 @@
     <Name>Southern Riverina</Name>
     <RegionNumber>18</RegionNumber>
     <Councils>Berrigan; Edward River; Federation; Murray River; Southern parts of Murrumbidgee</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>HIGH</DangerLevelToday>
     <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
@@ -165,7 +165,7 @@
     <Name>Northern Riverina</Name>
     <RegionNumber>19</RegionNumber>
     <Councils>Carrathool; Griffith; Hay; Leeton; Narrandera; Northern parts of Murrumbidgee</Councils>
-    <DangerLevelToday>MODERATE</DangerLevelToday>
+    <DangerLevelToday>HIGH</DangerLevelToday>
     <DangerLevelTomorrow>HIGH</DangerLevelTomorrow>
     <FireBanToday>No</FireBanToday>
     <FireBanTomorrow>No</FireBanTomorrow>
